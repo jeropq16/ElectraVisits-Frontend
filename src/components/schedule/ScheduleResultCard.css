@@ -1,0 +1,92 @@
+.result-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    margin-top: 24px;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.result-icon {
+    font-size: 36px;
+}
+
+.result-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #28a745;
+    margin: 0;
+}
+
+.result-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.result-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+}
+
+.result-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.result-badge {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.result-badge--confirmed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.result-footer {
+    background: linear-gradient(135deg, rgba(247, 148, 29, 0.1), rgba(255, 179, 71, 0.05));
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.result-note {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+}

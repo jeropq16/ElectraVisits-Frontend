@@ -1,0 +1,25 @@
+.nic-search-bar {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+    margin-bottom: 24px;
+    padding: 24px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.nic-search-input {
+    flex: 1;
+}
+
+@media (max-width: 640px) {
+    .nic-search-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nic-search-bar button {
+        width: 100%;
+    }
+}

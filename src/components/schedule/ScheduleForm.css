@@ -1,0 +1,67 @@
+.schedule-form-container {
+    padding: 40px 0;
+}
+
+.schedule-form-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-main);
+    padding: 40px;
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.schedule-form-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--celsia-gradient);
+}
+
+.schedule-form-header {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.schedule-form-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0 0 12px 0;
+}
+
+.schedule-form-subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.schedule-form {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 640px) {
+    .schedule-form-container {
+        padding: 20px 0;
+    }
+
+    .schedule-form-card {
+        padding: 32px 24px;
+        border-radius: var(--radius-md);
+    }
+
+    .schedule-form-title {
+        font-size: 26px;
+    }
+
+    .schedule-form-subtitle {
+        font-size: 14px;
+    }
+}

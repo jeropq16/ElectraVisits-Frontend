@@ -1,0 +1,77 @@
+.timeslot-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.timeslot-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.timeslot-required {
+    color: #dc3545;
+}
+
+.timeslot-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.timeslot-option {
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.timeslot-option:hover {
+    border-color: #f7941d;
+    box-shadow: 0 4px 12px rgba(247, 148, 29, 0.15);
+}
+
+.timeslot-option--active {
+    border-color: #f7941d;
+    background: linear-gradient(135deg, rgba(247, 148, 29, 0.1), rgba(255, 179, 71, 0.1));
+    box-shadow: 0 4px 12px rgba(247, 148, 29, 0.2);
+}
+
+.timeslot-icon {
+    font-size: 32px;
+}
+
+.timeslot-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.timeslot-time {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.timeslot-hours {
+    font-size: 13px;
+    color: #666;
+}
+
+.timeslot-error-message {
+    font-size: 13px;
+    color: #dc3545;
+}
+
+@media (max-width: 640px) {
+    .timeslot-options {
+        grid-template-columns: 1fr;
+    }
+}

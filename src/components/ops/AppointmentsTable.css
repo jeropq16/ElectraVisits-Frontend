@@ -1,0 +1,97 @@
+.appointments-table-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+.appointments-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.appointments-table thead {
+    background: linear-gradient(135deg, #f7941d, #ffb347);
+}
+
+.appointments-table th {
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.appointments-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.2s;
+}
+
+.appointments-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.appointments-table td {
+    padding: 16px;
+    font-size: 14px;
+    color: #333;
+}
+
+.appointments-table-customer {
+    min-width: 200px;
+}
+
+.customer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.customer-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.customer-nic {
+    font-size: 13px;
+    color: #666;
+}
+
+.appointments-empty {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    padding: 60px 24px;
+    text-align: center;
+}
+
+.appointments-empty-text {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .appointments-table {
+        font-size: 13px;
+    }
+
+    .appointments-table th,
+    .appointments-table td {
+        padding: 12px 8px;
+    }
+
+    .appointments-table th {
+        font-size: 12px;
+    }
+
+    .customer-name {
+        font-size: 14px;
+    }
+
+    .customer-nic {
+        font-size: 12px;
+    }
+}

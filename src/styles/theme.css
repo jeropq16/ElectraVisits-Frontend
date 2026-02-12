@@ -1,0 +1,23 @@
+:root {
+    --celsia-orange: #f7941d;
+    --celsia-orange-light: #ffb347;
+    --celsia-orange-dark: #e6830c;
+
+    --celsia-gradient: linear-gradient(135deg, var(--celsia-orange), var(--celsia-orange-light));
+    --celsia-gradient-hover: linear-gradient(135deg, var(--celsia-orange-dark), var(--celsia-orange));
+
+    --celsia-green: #28a745;
+    --celsia-blue: #17a2b8;
+    --celsia-red: #dc3545;
+    --bg-light: #fef9f3;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --border-color: #e0e0e0;
+    --white: #ffffff;
+
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --shadow-main: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --shadow-orange: 0 4px 15px rgba(247, 148, 29, 0.3);
+    --radius-md: 12px;
+    --radius-lg: 16px;
+}
