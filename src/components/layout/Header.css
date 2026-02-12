@@ -99,14 +99,7 @@
 }
 
 /* Solo mostrar el logout de cabecera en desktop */
-.logout-desktop {
-    display: inline-block;
-}
-
 @media (max-width: 600px) {
-    .logout-desktop {
-        display: none !important;
-    }
     .logout-mobile-btn {
         display: block;
         position: fixed;

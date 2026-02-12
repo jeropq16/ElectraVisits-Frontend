@@ -1,6 +1,7 @@
+
 import React from 'react';
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { isAuthenticated, clearSession, getRefreshToken } from '../../utils/storage';
 import { logout } from '../../services/auth';
 import logo from '../../assets/images/logo.png';
@@ -9,11 +10,12 @@ import './Header.css';
 const Header: React.FC = () => {
     const navigate = useNavigate();
     const [userIsAuthenticated, setUserIsAuthenticated] = useState(isAuthenticated());
+    const location = useLocation();
 
-    // Actualiza el estado si cambia la sesión
+    // Actualiza el estado si cambia la sesión o la ruta
     useEffect(() => {
         setUserIsAuthenticated(isAuthenticated());
-    }, []);
+    }, [location]);
 
     const handleLogout = async () => {
         try {
@@ -54,7 +56,7 @@ const Header: React.FC = () => {
                                 <div className="header-action-text" onClick={() => navigate('/ops')}>
                                     Panel Operaciones
                                 </div>
-                                <div className="header-action-text logout logout-desktop" onClick={handleLogout}>
+                                <div className="header-action-text logout" onClick={handleLogout}>
                                     Salir
                                 </div>
                             </>
@@ -66,10 +68,14 @@ const Header: React.FC = () => {
                     </div>
                 </div>
             </header>
-            {/* Botón flotante de logout solo en mobile */}
-            {userIsAuthenticated && (
+            {/* Botón flotante solo en mobile, muestra login/logout según sesión */}
+            {userIsAuthenticated ? (
                 <button className="logout-mobile-btn" onClick={handleLogout}>
                     Salir
+                </button>
+            ) : (
+                <button className="logout-mobile-btn" onClick={() => navigate('/login')}>
+                    Iniciar Sesión
                 </button>
             )}
         </>
