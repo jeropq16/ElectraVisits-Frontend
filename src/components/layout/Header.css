@@ -98,6 +98,44 @@
     color: var(--text-muted);
 }
 
+/* Solo mostrar el logout de cabecera en desktop */
+.logout-desktop {
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+    .logout-desktop {
+        display: none !important;
+    }
+    .logout-mobile-btn {
+        display: block;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100vw;
+        background: var(--celsia-gradient);
+        color: #fff;
+        font-size: 18px;
+        font-weight: 700;
+        border: none;
+        border-radius: 0;
+        padding: 18px 0 18px 0;
+        z-index: 9999;
+        box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+        cursor: pointer;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: background 0.2s;
+    }
+}
+
+@media (min-width: 601px) {
+    .logout-mobile-btn {
+        display: none !important;
+    }
+}
+
 @media (max-width: 1024px) {
     .header-slogan {
         display: none;
