@@ -1,11 +1,11 @@
-// Cliente API con interceptor para manejo automático de refresh token
+
 
 import axios, { AxiosError } from 'axios';
 import type { AxiosInstance, InternalAxiosRequestConfig } from 'axios';
 import { getAccessToken, getRefreshToken, saveSession, clearSession } from '../utils/storage';
 import type { AuthResponseDto } from '../types/auth';
 
-export const BASE_URL = 'http://localhost:5033';
+export const BASE_URL = import.meta.env.VITE_API_URL;
 
 const apiClient: AxiosInstance = axios.create({
     baseURL: BASE_URL,
