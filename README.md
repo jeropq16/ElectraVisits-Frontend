@@ -1,5 +1,7 @@
 # ElectraVisits - Frontend
 
+## Link de la app:  https://agreeable-ocean-01fdfb50f-preview.eastus2.1.azurestaticapps.net
+
 Sistema de agendamiento de visitas técnicas de **Celsia** desarrollado con React + TypeScript + Vite.
 
 ## 📋 Descripción
