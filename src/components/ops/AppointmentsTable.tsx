@@ -51,21 +51,22 @@ const AppointmentsTable: React.FC<AppointmentsTableProps> = ({ appointments, onR
                             const isConfirmed = appointment.status.toLowerCase() === 'confirmed';
                             return (
                                 <tr key={appointment.id}>
-                                    <td className="appointments-table-customer">
+                                    <td className="appointments-table-customer" data-label="Cliente">
                                         <div className="customer-info">
                                             <div className="customer-name">{appointment.customer.name}</div>
                                             <div className="customer-nic">NIC: {appointment.customer.nic}</div>
                                         </div>
                                     </td>
-                                    <td>{new Date(appointment.date).toLocaleDateString('es-ES')}</td>
-                                    <td>{appointment.timeSlot}</td>
-                                    <td>
+                                    <td data-label="Fecha">{new Date(appointment.date).toLocaleDateString('es-ES')}</td>
+                                    <td data-label="Franja">{appointment.timeSlot}</td>
+                                    <td data-label="Estado">
                                         <StatusBadge status={appointment.status} />
                                     </td>
-                                    <td>
+                                    <td data-label="Acciones">
                                         <Button
                                             variant={isConfirmed ? 'danger' : 'primary'}
                                             onClick={() => handleOpenModal(appointment)}
+                                            fullWidth
                                         >
                                             {isConfirmed ? 'Cancelar' : 'Confirmar'}
                                         </Button>

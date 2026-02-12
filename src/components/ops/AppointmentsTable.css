@@ -95,3 +95,60 @@
         font-size: 12px;
     }
 }
+
+@media (max-width: 600px) {
+    .appointments-table-container {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+    }
+    .appointments-table,
+    .appointments-table thead,
+    .appointments-table tbody,
+    .appointments-table tr {
+        display: block;
+        width: 100%;
+    }
+    .appointments-table thead {
+        display: none;
+    }
+    .appointments-table tr {
+        margin-bottom: 18px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        padding: 12px 8px;
+        border: 1px solid #eee;
+    }
+    .appointments-table td {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0;
+        border: none;
+        font-size: 14px;
+        position: relative;
+    }
+    .appointments-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #888;
+        flex: 0 0 120px;
+        font-size: 13px;
+        margin-right: 8px;
+        text-align: left;
+    }
+    .appointments-table-customer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+    .appointments-table td:last-child {
+        justify-content: flex-end;
+    }
+    .appointments-table tr {
+        border-bottom: none;
+    }
+}
+}
